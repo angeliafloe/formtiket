@@ -1,0 +1,57 @@
+<!doctype html>
+<html xmlns:th="http://www.thymeleaf.org">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" th:href="@{/css/dashboard.css}" />
+  </head>
+
+  <body>
+    <nav class="navbar">
+      <div class="navbar-brand">
+        <span class="brand-icon">🎟</span> Admin Dashboard
+      </div>
+      <a class="btn btn-danger" th:href="@{/login}">Logout</a>
+    </nav>
+
+    <main class="container">
+      <div class="dashboard-header">
+        <h2>Welcome <span th:text="${name}"></span> 👋</h2>
+      </div>
+
+      <div class="dashboard-grid">
+        <div class="card">
+          <div class="card-content">
+            <h3>Manage Users</h3>
+            <p>View, edit, and manage all registered customer accounts.</p>
+          </div>
+          <a class="btn btn-primary" th:href="@{/admin/users}">Manage Data →</a>
+        </div>
+
+        <div class="card">
+          <div class="card-content">
+            <h3>Manage Tickets</h3>
+            <p>
+              Create new event listings, update seating, or remove expired
+              tickets.
+            </p>
+          </div>
+          <a class="btn btn-primary" href="#">Manage Data →</a>
+        </div>
+
+        <div class="card">
+          <div class="card-content">
+            <h3>Orders & Revenue</h3>
+            <p>
+              Track all successful customer transactions and view order
+              processing logs.
+            </p>
+          </div>
+          <a class="btn btn-primary" href="#">Manage Data →</a>
+        </div>
+      </div>
+
+    </main>
+  </body>
+</html>

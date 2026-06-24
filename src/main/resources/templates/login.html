@@ -1,0 +1,51 @@
+<!doctype html>
+<html xmlns:th="http://www.thymeleaf.org">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}" />
+  </head>
+  <body>
+    <div class="bg-blur-wrapper">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="blob blob-3"></div>
+    </div>
+
+    <div class="container">
+      <h2>Welcome Back</h2>
+
+      <form th:action="@{/login}" method="post">
+        <div class="input-group">
+          <input
+            type="email"
+            name="email"
+            placeholder="Email address"
+            required
+          />
+        </div>
+
+        <div class="input-group">
+          <input
+            type="password"
+            name="password"
+            placeholder="Password"
+            required
+          />
+        </div>
+
+        <button type="submit">Sign In</button>
+      </form>
+
+      <p th:if="${error}" th:text="${error}" class="error-message"></p>
+
+      <div class="form-footer">
+        Don't have an account? <a th:href="@{/register}">Register here</a>
+      </div>
+    </div>
+    <script th:if="${success}">
+      alert("Registration successful! Please login.");
+    </script>
+  </body>
+</html>

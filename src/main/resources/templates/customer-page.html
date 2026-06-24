@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Dashboard</title>
+    <link rel="stylesheet" th:href="@{/css/customer.css}" />
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="navbar-brand">
+        <span class="brand-icon"></span> Form Tiket
+    </div>
+    
+    <div class="navbar-actions">
+        <a href="#" class="profile-link">
+            <span class="profile-icon"></span> My Profile
+        </a>
+        <a th:href="@{/logout}" class="btn-logout">Logout</a>
+    </div>
+</nav>
+
+<main class="container">
+
+    <header class="welcome-header">
+        <h1>Welcome, <span th:text="${name}">Customer</span>!</h1>
+        <p>Browse, explore, and secure your tickets to the best events in town.</p>
+    </header>
+
+    <section class="cards-grid">
+        <div class="card">
+            <div class="card-body">
+                <h3>Browse Tickets</h3>
+                <p>View available live events and find your next premium experience.</p>
+            </div>
+            <a href="#" class="btn btn-secondary">Explore Events</a>
+        </div>
+
+        <div class="card">
+            <div class="card-body">
+                <h3>My Orders</h3>
+                <p>Access your purchased digital tickets, receipts, and booking history.</p>
+            </div>
+            <a href="#" class="btn btn-secondary">View Orders</a>
+        </div>
+    </section>
+
+    <section class="events-section">
+        <h2>Featured Events</h2>
+
+        <div class="event-list">
+            <div class="event-ticket">
+                <div class="ticket-info">
+                    <h3>Coldplay World Tour</h3>
+                    <div class="ticket-meta">
+                        <span class="meta-item">📅 12 July 2026</span>
+                        <span class="meta-item price-tag">Rp 750.000</span>
+                    </div>
+                </div>
+                <div class="ticket-action">
+                    <a href="#" class="btn btn-primary">Book Ticket</a>
+                </div>
+            </div>
+
+            <div class="event-ticket">
+                <div class="ticket-info">
+                    <h3>Jakarta Music Festival</h3>
+                    <div class="ticket-meta">
+                        <span class="meta-item">📅 20 August 2026</span>
+                        <span class="meta-item price-tag">Rp 300.000</span>
+                    </div>
+                </div>
+                <div class="ticket-action">
+                    <a href="#" class="btn btn-primary">Book Ticket</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+</body>
+</html>
